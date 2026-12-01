@@ -1,5 +1,8 @@
 <?php
-class bus{
+
+namespace Model;
+
+class Bus{
     private $placa;
     private $capacidadPasajeros;
     private $preciosPasaje;
